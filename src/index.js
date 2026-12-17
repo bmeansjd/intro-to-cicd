@@ -1,5 +1,5 @@
-function sayHi(name) {
-  return `Hello there ${name}`
+function sayHi(Brenda) {
+  return `Hello there ${Brenda}`
 }
 
 module.exports = sayHi
